@@ -42,14 +42,7 @@ const mockAIResponse = async (content: string) => {
   }
   // Default responses
   else {
-    const responses = [
-      "That's an interesting topic! Let's explore it together.",
-      "I understand what you're asking about. Here's what I think...",
-      "Great question! From my analysis...",
-      "I'd be happy to help you with that. Here's my perspective...",
-      "Let me share my thoughts on this topic..."
-    ];
-    response = responses[Math.floor(Math.random() * responses.length)];
+    response = "I don't have a good answer for that yet. I can help with programming questions, explaining code, best practices and planning a project.";
   }
 
   return {

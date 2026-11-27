@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # PrimerGPT
 
 A chat application with AI capabilities, built with Next.js and Express.
